@@ -1,19 +1,14 @@
 <h1>😎 웨베베베벱</h1>
 <ul>
   <li>
-    <a
-      href=""
-      >팀 성장 목표</a
-    >
+    <a href="">팀 성장 목표</a>
   </li>
 </ul>
 
 <h2>👮🏻 팀 규칙</h2>
 <ul>
   <li>
-    <a href=""
-      >그라운드 룰</a
-    >
+    <a href="https://github.com/boostcampwm-2024/refactor-web30-stop-troublepainter/wiki/%F0%9F%91%AE%F0%9F%8F%BB-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0">그라운드 룰</a>
   </li>
 </ul>
 
@@ -27,19 +22,13 @@
     <summary>WEEK 01</summary>
     <ul>
       <li>
-        <a href=""
-          >WEEK 01 주간 계획</a
-        >
+        <a href="">WEEK 01 주간 계획</a>
       </li>
       <li>
-        <a href=""
-          >WEEK 01 데일리 스크럼</a
-        >
+        <a href="">WEEK 01 데일리 스크럼</a>
       </li>
       <li>
-        <a href=""
-          >WEEK 01 주간 회고</a
-        >
+        <a href="">WEEK 01 주간 회고</a>
       </li>
     </ul>
   </details>
