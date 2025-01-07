@@ -1,7 +1,7 @@
 <h1>😎 웨베베베벱</h1>
 <ul>
   <li>
-    <a href="">팀 성장 목표</a>
+    <a href="https://github.com/boostcampwm-2024/refactor-web30-stop-troublepainter/wiki/%F0%9F%98%8E-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C">팀 성장 목표</a>
   </li>
 </ul>
 
