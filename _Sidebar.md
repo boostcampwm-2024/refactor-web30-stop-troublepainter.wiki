@@ -22,7 +22,7 @@
     <summary>WEEK 01</summary>
     <ul>
       <li>
-        <a href="">WEEK 01 주간 계획</a>
+        <a href="https://github.com/boostcampwm-2024/refactor-web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D">WEEK 01 주간 계획</a>
       </li>
       <li>
         <a href="">WEEK 01 데일리 스크럼</a>
