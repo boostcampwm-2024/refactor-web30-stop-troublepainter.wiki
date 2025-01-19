@@ -55,3 +55,10 @@
     <a href="">회의록</a>
   </li>
 </ul>
+
+<h2>📚 멘토링 일지</h2>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2024/refactor-web30-stop-troublepainter/wiki/AI-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80">AI 리팩토링 멘토링 일지</a>
+  </li>
+</ul>
