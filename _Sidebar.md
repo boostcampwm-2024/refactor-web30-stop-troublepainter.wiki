@@ -4,6 +4,9 @@
     <a href="https://github.com/boostcampwm-2024/refactor-web30-stop-troublepainter/wiki/%F0%9F%98%8E-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C">팀 성장 목표</a>
   </li>
   <li>
+    <a href="https://github.com/boostcampwm-2024/refactor-web30-stop-troublepainter/wiki/%F0%9F%93%A3-CS-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%A2%85%ED%95%A9-%EB%B3%B4%EA%B3%A0%EC%84%9C">CS 리팩토링 종합 보고서</a>
+  </li>
+  <li>
     <a href="https://github.com/boostcampwm-2024/refactor-web30-stop-troublepainter/wiki/%F0%9F%A4%96-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D">인공지능 리팩토링 계획</a>
   </li>
 </ul>
