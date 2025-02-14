@@ -83,6 +83,20 @@
       </li>
     </ul>
   </details>
+<details>
+    <summary>WEEK 05</summary>
+    <ul>
+      <li>
+        <a href="">WEEK 05 주간 계획</a>
+      </li>
+      <li>
+        <a href="">WEEK 05 데일리 스크럼</a>
+      </li>
+      <li>
+        <a href="">WEEK 05 주간 회고</a>
+      </li>
+    </ul>
+  </details>
 </ul>
 
 <h2>📗 회의록</h2>
