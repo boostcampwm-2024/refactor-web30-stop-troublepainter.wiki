@@ -97,6 +97,21 @@
       </li>
     </ul>
   </details>
+
+<details>
+    <summary>WEEK 06</summary>
+    <ul>
+      <li>
+        <a href="">WEEK 06 주간 계획</a>
+      </li>
+      <li>
+        <a href="">WEEK 06 데일리 스크럼</a>
+      </li>
+      <li>
+        <a href="">WEEK 06 주간 회고</a>
+      </li>
+    </ul>
+  </details>
 </ul>
 
 <h2>📗 회의록</h2>
